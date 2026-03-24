@@ -96,8 +96,10 @@ DELETE
 Successfully built a REST API
 All CRUD operations are working
 Data is stored and retrieved from MySQL database
-<img width="1510" height="921" alt="Screenshot 2026-03-24 at 3 30 20 PM" src="https://github.com/user-attachments/assets/7ecce859-b8ed-4741-9fec-2ca8f59a7692" />
+
 <img width="1512" height="982" alt="Screenshot 2026-03-24 at 3 31 09 PM" src="https://github.com/user-attachments/assets/279cc789-28af-46f2-ac24-735ec8a1f23b" />
 <img width="1512" height="982" alt="Screenshot 2026-03-24 at 3 32 01 PM" src="https://github.com/user-attachments/assets/273787db-9e80-4fcc-963b-93828f592f04" />
 <img width="1512" height="982" alt="Screenshot 2026-03-24 at 3 32 14 PM" src="https://github.com/user-attachments/assets/b4c0bbf7-4b4c-4bd6-b6f3-8d1458280ca4" />
+<img width="1512" height="982" alt="Screenshot 2026-03-24 at 3 48 15 PM" src="https://github.com/user-attachments/assets/ce01a499-3f99-4489-a23f-c61ffcac0cc9" />
+
 
