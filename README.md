@@ -1,4 +1,4 @@
-Student Management REST API (Spring Boot + MySQL)
+
 Title: Development of a RESTful API using Spring Boot with MySQL for performing CRUD operations on Student data.
 
 Aim: To design and implement a backend application using Spring Boot that can handle basic database operations (Create, Read, Update, Delete) for a Student entity and store data in MySQL.
